@@ -62,3 +62,4 @@ Set the project start date and save a baseline in the first ten minutes, before 
 Conceptdraw Project 14 is a product of CS Odessa. Windows 10 and Windows 11 are trademarks of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:2fca67ad5e -->
+
